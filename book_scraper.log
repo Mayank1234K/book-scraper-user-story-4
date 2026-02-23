@@ -1,0 +1,2 @@
+2026-02-23 19:29:10,066 - ERROR - HTTP Error 404 at http://books.toscrape.com/page-3.html
+2026-02-23 19:29:10,068 - INFO - Data saved to books_data.csv
