@@ -51,9 +51,7 @@ def scrape_books():
 
 
 def save_to_csv(books):
-    """
-    Save scraped data into CSV file
-    """
+    
 
     keys = ["Title", "Price", "Rating", "Availability", "URL"]
 
